@@ -1,3 +1,3 @@
 # Shell Games in Shell Language
 
-This is a collection of shell games written in Shell language.
+This is a collection of terminal shell games written in Shell language.
