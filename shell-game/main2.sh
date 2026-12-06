@@ -3,7 +3,7 @@
 score=0  #score variable to keep track of the player's score
 rounds=0 #rounds variable to keep track of the number of rounds played
 
-echo "=== Welcome to the Shell Game ==="
+echo "=== Welcome to the Shell Game ===" #print the welcome message for the shell game
 
 while true; do #start an infinite loop for the game rounds
 	((rounds++)) #increment the rounds counter at the start of each round

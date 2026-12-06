@@ -3,7 +3,7 @@
 ball=$(((RANDOM % 3) + 1))     #generate a random number between 1 and 3 to determine which shell the ball starts under
 shuffles=$(((RANDOM % 5) + 3)) #generate a random number between 3 and 7 to determine how many times the shells will be shuffled
 
-echo "=== Shell Game ==="
+echo "=== Shell Game ===" #print the title of the game
 echo "The ball is hidden under one of 3 shells (1, 2, or 3)."
 echo "Shuffling $shuffles times..." #print the number of shuffles that will occur
 

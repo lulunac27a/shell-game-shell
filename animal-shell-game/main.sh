@@ -36,7 +36,7 @@ shuffle_shells() { #function to shuffle the shells a given number of times
 }
 
 clear
-echo "=== ANIMAL SHELL GAME ==="
+echo "=== ANIMAL SHELL GAME ===" #print the title of the game
 echo "Watch closely where the $animal hides!"
 echo ""
 
